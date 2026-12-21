@@ -6,3 +6,5 @@ gen_audio.py
 build_extras.py
 __pycache__/
 .DS_Store
+
+screenshots/
