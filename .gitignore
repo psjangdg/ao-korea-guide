@@ -1,0 +1,8 @@
+# local helpers / secrets (never publish)
+supabase_db_password.txt
+supabase_config.json
+supabase_schema.sql
+gen_audio.py
+build_extras.py
+__pycache__/
+.DS_Store

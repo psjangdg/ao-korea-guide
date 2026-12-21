@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://psjangdg.github.io/ao-korea-guide/sitemap.xml
