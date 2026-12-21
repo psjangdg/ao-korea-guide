@@ -146,10 +146,6 @@
       const show = value === "all" || card.getAttribute("data-cat") === value;
       card.style.display = show ? "" : "none";
     });
-    $$('.sign-card[data-group="sign"]').forEach((card) => {
-      const show = value === "all" || card.getAttribute("data-cat") === value;
-      card.style.display = show ? "" : "none";
-    });
   }
 
   function tagCards(group, containerIds) {
