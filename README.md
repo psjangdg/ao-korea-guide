@@ -19,6 +19,7 @@
 - 静的サイト（HTML/CSS/JS）。GitHub Pagesで配信。
 - 音声：`audio/*.mp3`（133本、edge-tts `ko-KR-SunHiNeural`）。
 - データ：`assets/data.js`（フレーズ・駅・アプリ・チェックリスト）。
+- メインJS：`assets/app-20261221b.js`（`index.html` から読み込み。旧 `assets/app.js` は Pages CDN キャッシュ回避のため別名にしたもの）。
 - 掲示板：Supabase（`posts` テーブル、RLSで公開SELECT/INSERTのみ、`report_post` RPCで通報数加算、トリガーでリンク・金銭ワード・長さ検証）。
 - リクエスト：Googleフォーム（entry.91461991 / entry.1065852666）へ非表示iframeで送信。
 - アクセス解析：Google Analytics 4（G-G4EH8DQD9S）。広告：Google AdSense（ca-pub-7383660614927132）。
